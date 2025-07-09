@@ -1,0 +1,5 @@
+{
+  "imports": {
+    "replicate": "https://esm.sh/replicate"
+  }
+}
